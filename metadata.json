@@ -1,0 +1,6 @@
+{
+  "name": "Skill Exchange",
+  "description": "Peer-to-peer skill exchange platform with AI-powered mutual skill matching, skill discovery, profile management, and onboarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile &amp; Skill Setup — Skill Exchange</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="111fb3bcce3fa7a4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#973311',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A27',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#1D6A51',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A7F2D2',
+        'light-on-secondary-container': '#257157',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00769B',
+        'light-on-tertiary-container': '#E1F3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1F1B17',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E2D8D2',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2EB',
+        'light-surface-container': '#F6ECE6',
+        'light-surface-container-high': '#F0E6E0',
+        'light-surface-container-highest': '#EAE1DA',
+        'light-on-surface': '#1F1B17',
+        'light-surface-variant': '#FCDCD3',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DEC0B8',
+        'light-inverse-surface': '#342F2B',
+        'light-inverse-on-surface': '#F9EFE8',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5E1600',
+        'dark-primary-container': '#B84A27',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#8CD5B7',
+        'dark-on-secondary': '#003828',
+        'dark-secondary-container': '#005941',
+        'dark-on-secondary-container': '#85CEAF',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#00769B',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130F',
+        'dark-on-background': '#EAE1DA',
+        'dark-surface': '#17130F',
+        'dark-surface-dim': '#17130F',
+        'dark-surface-bright': '#3E3834',
+        'dark-surface-container-lowest': '#110D0A',
+        'dark-surface-container-low': '#1F1B17',
+        'dark-surface-container': '#231F1B',
+        'dark-surface-container-high': '#2E2925',
+        'dark-surface-container-highest': '#393430',
+        'dark-on-surface': '#EAE1DA',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#EAE1DA',
+        'dark-inverse-on-surface': '#342F2B',
+        'dark-inverse-primary': '#A53C1A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Saira"', 'sans-serif'],
+        'headline': ['"Saira"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Saira:wght@500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-8">
+          <a href="../ai-skill-matching/AISkillMatchingFeed.html" class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]">swap_horiz</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Skill Exchange</span>
+          </a>
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-2">
+            <a href="../ai-skill-matching/AISkillMatchingFeed.html" class="px-4 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">AI Matches</span>
+            </a>
+            <a href="../skill-discovery/SkillDiscoverySearch.html" class="px-4 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Discover Skills</span>
+            </a>
+            <a href="../profile-skill-setup/ProfileSkillSetup.html" aria-current="page" class="px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">My Profile</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="hidden sm:flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">toll</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">12 Credits</span>
+          </div>
+          <a href="../profile-skill-setup/ProfileSkillSetup.html" class="flex items-center gap-2.5 pl-1.5 pr-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxQ5bfLJRID8V6r_9huysDsD4bpSMHBtWjS50x4MHxW5dhUflJEUJjTW39nFo-yLwkzoEEbagoqRKzqTWklVuKr_-UY2MWs3rgXRkuKCAkgDl1Ga_Lg9NjVKot7TxNose-BDM5pj49a4EzN-q3SHd7F2RhMRk6eXJIh89aEiMQU7cH41jgIgP3k_mbee-URxpMMy3JtVwq2Ep4GT9SI241_jioPTPfruFPf2aalU73bNrsOBDo" alt="Elena Rostova" class="w-7 h-7 rounded-full object-cover" data-stitch-original-src="df70e4972161c93d===../../images/avatar_elena.jpg">
+            <span data-design-text-token="label-md" class="hidden sm:inline font-label text-label-md text-light-on-surface">Elena R.</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col gap-8">
+
+      <!-- Profile Identity Card -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxQ5bfLJRID8V6r_9huysDsD4bpSMHBtWjS50x4MHxW5dhUflJEUJjTW39nFo-yLwkzoEEbagoqRKzqTWklVuKr_-UY2MWs3rgXRkuKCAkgDl1Ga_Lg9NjVKot7TxNose-BDM5pj49a4EzN-q3SHd7F2RhMRk6eXJIh89aEiMQU7cH41jgIgP3k_mbee-URxpMMy3JtVwq2Ep4GT9SI241_jioPTPfruFPf2aalU73bNrsOBDo" alt="Elena Rostova" class="w-20 h-20 rounded-full object-cover border-2 border-light-outline-variant" data-stitch-original-src="df70e4972161c93d===../../images/avatar_elena.jpg">
+          <div class="flex flex-col gap-1.5">
+            <div class="flex flex-wrap items-center gap-3">
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Elena Rostova</h1>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">@elenarostova</span>
+              <span class="px-3 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums">4.9 ★ · 18 Swaps</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-2xl text-pretty">
+              Senior Backend Engineer · M.S. Computer Science · Austin, TX (Online &amp; Local) · Languages: English, Spanish
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="px-4 py-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">
+            <span data-design-text-token="label-lg">Edit Profile</span>
+          </button>
+          <a href="../ai-skill-matching/AISkillMatchingFeed.html" class="px-4 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+            <span data-design-text-token="label-lg">View AI Matches</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Two-Column Skill Management -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left Column: Skills I Can Teach -->
+        <section class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-6 flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Skills I Can Teach</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Add proficiency, experience, and portfolio proof to boost match confidence.</p>
+            </div>
+            <button type="button" onclick="toggleAddSkill()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg">Add skill</span>
+            </button>
+          </div>
+
+          <!-- Inline Add Skill Form (Hidden by default) -->
+          <form id="add-skill-form" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-4 flex flex-col gap-4" onsubmit="event.preventDefault(); addSkillCard();">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Skill name</span>
+                <input id="new-skill-name" type="text" placeholder="e.g. FastAPI &amp; Async Python" required class="w-full px-3.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Proficiency</span>
+                <select id="new-skill-level" class="w-full px-3.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+                  <option>Beginner</option>
+                  <option>Intermediate</option>
+                  <option selected>Advanced</option>
+                  <option>Expert</option>
+                </select>
+              </label>
+            </div>
+            <div class="flex items-center justify-end gap-2">
+              <button type="button" onclick="toggleAddSkill()" class="px-3.5 py-1.5 rounded-md text-light-on-surface-variant font-label text-label-md">Cancel</button>
+              <button type="submit" class="px-4 py-1.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-md">Save Skill</button>
+            </div>
+          </form>
+
+          <!-- Taught Skills List -->
+          <div id="teach-list" class="flex flex-col gap-4">
+            <article class="p-5 rounded-xl bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-3">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Python Programming</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Programming &amp; Development · Expert</p>
+                </div>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">verified</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">GitHub Portfolio</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                5+ years building data pipelines, REST APIs, and automation scripts. Happy to mentor beginners through live pair-programming.
+              </p>
+            </article>
+
+            <article class="p-5 rounded-xl bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-3">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Node.js &amp; Supabase Architecture</h3>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Programming &amp; Development · Advanced</p>
+                </div>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">description</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Case Study PDF</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                PostgreSQL schema design, authentication flows, and scalable backend APIs.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Right Column: Learning Goals & Availability -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+
+          <!-- Skills I Want to Learn -->
+          <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-6 flex flex-col gap-4">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Skills I Want to Learn</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Used by our Gemini AI matching engine to rank mutual swaps.</p>
+            <div class="flex flex-wrap gap-2">
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1.5 pl-3.5 pr-2 py-1.5 rounded-full bg-light-surface-variant text-light-on-surface-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md">UI/UX Design</span>
+                <button type="button" aria-label="Remove UI/UX Design" onclick="this.parentElement.remove()" class="w-5 h-5 rounded-full inline-flex items-center justify-center hover:bg-light-surface-container-highest">
+                  <span class="material-symbols-outlined text-[14px]">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1.5 pl-3.5 pr-2 py-1.5 rounded-full bg-light-surface-variant text-light-on-surface-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Graphic Design</span>
+                <button type="button" aria-label="Remove Graphic Design" onclick="this.parentElement.remove()" class="w-5 h-5 rounded-full inline-flex items-center justify-center hover:bg-light-surface-container-highest">
+                  <span class="material-symbols-outlined text-[14px]">close</span>
+                </button>
+              </span>
+              <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1.5 pl-3.5 pr-2 py-1.5 rounded-full bg-light-surface-variant text-light-on-surface-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Color Grading</span>
+                <button type="button" aria-label="Remove Color Grading" onclick="this.parentElement.remove()" class="w-5 h-5 rounded-full inline-flex items-center justify-center hover:bg-light-surface-container-highest">
+                  <span class="material-symbols-outlined text-[14px]">close</span>
+                </button>
+              </span>
+            </div>
+          </section>
+
+          <!-- Availability & Preferences -->
+          <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-6 flex flex-col gap-4">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Availability &amp; Preferences</h2>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between py-2 border-b border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Preferred format</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Online 1-on-1 Video</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Weekly windows</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Tue/Thu 6–8 PM CST</span>
+              </div>
+              <div class="flex items-center justify-between py-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Experience level</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Senior (5+ yrs)</span>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    function toggleAddSkill() {
+      const form = document.getElementById('add-skill-form');
+      form.hidden = !form.hidden;
+    }
+
+    function addSkillCard() {
+      const name = document.getElementById('new-skill-name').value.trim();
+      const level = document.getElementById('new-skill-level').value;
+      if (!name) return;
+
+      const list = document.getElementById('teach-list');
+      const card = document.createElement('article');
+      card.className = 'p-5 rounded-xl bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-2';
+      card.innerHTML = '<div class="flex items-start justify-between gap-4"><div><h3 class="font-title text-title-lg text-light-on-surface">' +
+        name.replace(/</g, '&lt;') + '</h3><p class="font-label text-label-md text-light-on-surface-variant">' + level + '</p></div></div>';
+      list.prepend(card);
+      document.getElementById('new-skill-name').value = '';
+      toggleAddSkill();
+    }
+  </script>
+
+
+</body></html>
